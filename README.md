@@ -35,6 +35,20 @@ python -m pytest
 
 51 tests run on every change.
 
+## How the data flows
+
+```mermaid
+flowchart LR
+  E["exposures.csv"] --> M["Classify and add<br/>risk weights"]
+  O["off_balance.csv"] --> M
+  D["derivatives.csv"] --> S["Derivatives, SA-CCR"]
+  G["general_ledger.csv"] --> C["Own funds"]
+  M & S & C --> T["Nine COREP templates"]
+  T --> V["EBA rules"]
+  T --> R["Compare with the books"]
+  T --> X["XBRL-CSV report"]
+```
+
 ## Limits
 
 - It covers nine templates. A real bank files many more.
