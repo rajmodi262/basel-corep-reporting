@@ -192,7 +192,7 @@ counts in full in the leverage exposure.
 2. Why is goodwill deducted from capital and not risk-weighted? (No value in liquidation; Art 36(1)(b).)
 3. What is loan-splitting and why does it need the property value? (Art 125; that's why DQ-03 matters.)
 4. Why does a T2 bond count less as it approaches maturity? (Art 64: it will not be there to absorb losses.)
-5. How can CET1 ratio be 15.9% while the leverage ratio is 10.1%? (Different denominators; see section 6.)
+5. How can CET1 ratio be 15.64% while the leverage ratio is 9.97%? (Different denominators; see section 6.)
 6. What happens if the CET1 ratio falls below OCR? (Restrictions on dividends and AT1 coupons, the MDA, Art 141 CRD.)
 7. What does the 12.5 in "12.5 × BIC" mean? (1 / 8%.)
 8. What is the difference between COREP and FINREP?

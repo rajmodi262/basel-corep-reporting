@@ -41,3 +41,7 @@ Since CR-002 the bank has derivatives (counterparty credit risk, CVA, FX risk). 
 trading book beyond FX, no securities financing transactions, no margined netting sets, no
 securitisations, and no IRB or internal models. Their template rows are left empty, and the EBA rules on those rows are reported as
 "not applicable" in `out/eba_validation_results.csv`.
+
+**Known gap, not conservative:** the retail class does not test the EUR 1 million limit on the total amount owed by one
+customer (Art 123). 52 synthetic retail customers are above it. Weighting their performing loans (EUR 66.0m) at 100%
+instead of 75% would add about EUR 16.5m to TREA and lower the CET1 ratio from 15.64% to 15.57%.
